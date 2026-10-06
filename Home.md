@@ -18,9 +18,13 @@
 
 ## Where the project stands
 
-**Recovery and repository setup — October 6, 2026.** The original chat history and Drive records have been located. A stored FINAL verification report exists for Backpacks 2.0.2.4 on Minecraft 1.20.1 / Forge 47.4.23. Historical certification is not a fresh test of the renamed project. Source/artifact reconciliation and the current publication checkpoint are being verified.
+**Recovery and repository setup — October 6, 2026.** The original chat history and Drive records have been located. A stored FINAL verification report exists for Backpacks 2.0.2.4 on Minecraft 1.20.1 / Forge 47.4.23. Historical certification is not a fresh test of the renamed project. A cleaned source bundle has been inspected, while source-tree import and fresh native gameplay verification remain open. On October 6, a credits-only commit removed eight documentation files; all eight were restored from their prior versions and the credits were preserved.
 
 The project name is now **Hearth and Haul**. Existing registry identifiers and save data must remain compatible; a new name is not permission to break old backpacks or worlds.
+
+## Development instructions
+
+Use the concise [project AGENTS.md](https://github.com/Herbertofury/Hearth-and-Haul/blob/main/AGENTS.md) to route work. Quickly check the hub/issues and local to-dos, preserve the primary request and active workers, and mark completion only after acceptance checks pass. Review complete diffs for accidental deletions before publishing.
 
 ## Explore the wiki
 
